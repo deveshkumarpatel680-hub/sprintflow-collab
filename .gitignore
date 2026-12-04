@@ -1,0 +1,19 @@
+# Python virtual environment & caches
+venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js & Vite build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local SQLite databases & environment files
+*.db
+*.sqlite3
+.env
+.vscode/
+.DS_Store

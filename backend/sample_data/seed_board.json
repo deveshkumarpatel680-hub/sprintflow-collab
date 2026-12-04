@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "username": "admin_devesh",
+      "full_name": "Devesh Patel",
+      "password": "AdminPassword123!",
+      "role": "ADMIN"
+    },
+    {
+      "username": "dev_ananya",
+      "full_name": "Ananya Verma",
+      "password": "MemberPassword123!",
+      "role": "MEMBER"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Implement JWT refresh token rotation",
+      "description": "Add short-lived access tokens and secure refresh verification.",
+      "status": "DONE",
+      "priority": "HIGH",
+      "assignee": "admin_devesh"
+    },
+    {
+      "title": "Build WebSocket board broadcast manager",
+      "description": "Push task create, move, and delete events to active clients.",
+      "status": "IN_PROGRESS",
+      "priority": "HIGH",
+      "assignee": "dev_ananya"
+    },
+    {
+      "title": "Add debounced keyword search and priority filter",
+      "description": "Support server-side pagination with status and priority query params.",
+      "status": "TODO",
+      "priority": "MEDIUM",
+      "assignee": "dev_ananya"
+    },
+    {
+      "title": "Configure GitHub Actions CI for backend and frontend",
+      "description": "Run pytest and tsc type-checking on every pull request.",
+      "status": "TODO",
+      "priority": "LOW",
+      "assignee": "admin_devesh"
+    }
+  ]
+}
